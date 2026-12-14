@@ -1,0 +1,164 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4eee3;
+  color: #243b2c;
+}
+
+header {
+  background: #183d2b;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+nav button {
+  background: transparent;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #42664d;
+}
+
+.page {
+  padding: 30px 6%;
+  min-height: 65vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 15px;
+  background: linear-gradient(#183d2bcc, #183d2bcc),
+  url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200")
+  center/cover;
+  color: white;
+  border-radius: 15px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.main-btn {
+  background: #b88a52;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.main-btn:hover {
+  background: #91683b;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.product {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px #0002;
+  padding-bottom: 15px;
+}
+
+.product img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product h3,
+.product p {
+  padding: 0 15px;
+}
+
+.product button {
+  margin-left: 15px;
+  padding: 10px 15px;
+  background: #183d2b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+input, textarea {
+  display: block;
+  width: 100%;
+  max-width: 450px;
+  padding: 13px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+
+.cart-item, .order-card {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+}
+
+.order-card button {
+  padding: 9px;
+  margin: 5px;
+  background: #183d2b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+footer {
+  background: #183d2b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  header {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  nav {
+    justify-content: center;
+  }
+}
